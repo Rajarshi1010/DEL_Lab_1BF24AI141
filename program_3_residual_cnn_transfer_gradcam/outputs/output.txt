@@ -1,0 +1,6 @@
+[Plain CNN (No BN, No Aug)] Final Test Acc: 0.4550
+[Plain CNN (BN + Aug)] Final Test Acc: 0.5765
+[Residual CNN (BN + Aug)] Final Test Acc: 0.5210
+Downloading: "https://download.pytorch.org/models/resnet18-f37072fd.pth" to C:\Users\arung/.cache\torch\hub\checkpoints\resnet18-f37072fd.pth
+[Transfer Learning] Frozen Feature Extraction Final Acc: 0.7030
+[Transfer Learning] Partial Fine-Tuning Final Acc: 0.8150

@@ -1,0 +1,15 @@
+Device: cuda
+[GD Variants] Final MSE - Batch: 0.04826, SGD: 0.04113, Mini-Batch: 0.04067
+[Optimizer] SGD+Nesterov (Const): Val Acc=0.8440, Val Loss=0.4467
+[Optimizer] SGD+Nesterov (StepLR): Val Acc=0.8420, Val Loss=0.4180
+[Optimizer] RMSprop (Const): Val Acc=0.8500, Val Loss=0.4547
+[Optimizer] RMSprop (StepLR): Val Acc=0.8575, Val Loss=0.3948
+[Optimizer] Adam (Const): Val Acc=0.8475, Val Loss=0.4636
+[Optimizer] Adam (StepLR): Val Acc=0.8500, Val Loss=0.4116
+[Regularization] Overfit Baseline: Epochs=30, Train Acc=0.9900, Val Acc=0.8050
+[Regularization] Dropout (0.4): Epochs=30, Train Acc=0.9083, Val Acc=0.8085
+[Regularization] L2 Reg (wd=5e-3): Epochs=30, Train Acc=0.9525, Val Acc=0.8095
+[Regularization] Data Augmentation: Epochs=30, Train Acc=0.8167, Val Acc=0.7685
+Early stopping triggered at epoch 24
+[Regularization] Combined + EarlyStop: Epochs=24, Train Acc=0.7433, Val Acc=0.7640
+[Plain vs Residual MLP] Plain Val Acc=0.8450, Residual Val Acc=0.8490
